@@ -12,14 +12,14 @@ prompt = "javierolmedo@hackpuntes:~$"
 # Phrases typed in the header, one after another. {cves} = number of CVEs.
 typed = [
   "Hey, I'm Javier Olmedo 👋",
-  "OSCP · OSWE · OSEP · CRTO · {cves} CVEs",
+  "OSCP · OSWE · OSEP · CRTO · CRTOM · {cves} CVEs",
   "Author of Hackpuntes Blog · CTF Player",
 ]
 
 # Rows of the `whoami` terminal card (emoji, key, value).
 whoami = [
   ["🛡️", "role", "Senior Offensive Security Specialist"],
-  ["📍", "base", "Toledo, Spain · UTC+1"],
+  ["📍", "base", "Illescas (Toledo), Spain · UTC+1"],
   ["🎯", "focus", "Red Team · Active Directory · Web & Mobile pentesting · Reversing"],
   ["🧰", "arsenal", "Burp Suite · Frida · Nmap · custom tooling"],
   ["💻", "code", "Python · Go · C# · PowerShell · PHP · JavaScript"],
@@ -31,7 +31,7 @@ whoami = [
 links = [
   ["hackpuntes.com", "https://hackpuntes.com", "hackpuntes"],
   ["linkedin", "https://www.linkedin.com/in/jjavierolmedo/", "linkedin"],
-  ["hackthebox", "https://app.hackthebox.com/profile/37005", "hackthebox"],
+  ["hackthebox", "https://app.hackthebox.com/public/users/37005", "hackthebox"],
   ["exploit-db", "https://www.exploit-db.com/?author=9580", "exploit-db"],
   # 0day.today now redirects to an unrelated casino site. To re-enable it,
   # uncomment the line and add an icon as assets/icons/0day.svg.

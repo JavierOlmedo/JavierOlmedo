@@ -14,7 +14,7 @@
 <p align="center">
 <a href="https://hackpuntes.com"><img src="assets/dist/nav-hackpuntes-com.svg" height="34" alt="hackpuntes.com"></a>
 <a href="https://www.linkedin.com/in/jjavierolmedo/"><img src="assets/dist/nav-linkedin.svg" height="34" alt="linkedin"></a>
-<a href="https://app.hackthebox.com/profile/37005"><img src="assets/dist/nav-hackthebox.svg" height="34" alt="hackthebox"></a>
+<a href="https://app.hackthebox.com/public/users/37005"><img src="assets/dist/nav-hackthebox.svg" height="34" alt="hackthebox"></a>
 <a href="https://www.exploit-db.com/?author=9580"><img src="assets/dist/nav-exploit-db.svg" height="34" alt="exploit-db"></a>
 <a href="https://medium.com/@javierolmedo"><img src="assets/dist/nav-medium.svg" height="34" alt="medium"></a>
 <a href="https://x.com/jjavierolmedo"><img src="assets/dist/nav-x.svg" height="34" alt="x"></a>
@@ -28,7 +28,7 @@
   <img src="assets/dist/title-whoami-dark.svg" width="100%" alt="whoami">
 </picture>
 
-<img src="assets/dist/whoami.svg" width="100%" alt="whoami: Senior Offensive Security Specialist based in Toledo, Spain. Red Team, Active Directory, web and mobile pentesting, reversing. OSCP, OSWE, OSEP, CRTO. Author of hackpuntes.com.">
+<img src="assets/dist/whoami.svg" width="100%" alt="whoami: Senior Offensive Security Specialist based in Illescas (Toledo), Spain. Red Team, Active Directory, web and mobile pentesting, reversing. OSCP, OSWE, OSEP, CRTO, CRTOM. Author of hackpuntes.com.">
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/dist/title-certs-light.svg">
@@ -56,7 +56,7 @@
 <a title="MITRE ATT&CK - Lateral Movement" href="https://credentials.offsec.com/3d0dc418-6478-4c20-b019-65379718e923" target="_blank">
 <img src="https://raw.githubusercontent.com/JavierOlmedo/JavierOlmedo/main/img/badge_mitre_attck_lateral_movement.png" height="100" alt="MITRE Lateral Movement"></a>
 
-<a title="Offshore Pro Lab" href="https://app.hackthebox.com/profile/37005" target="_blank">
+<a title="Offshore Pro Lab" href="https://app.hackthebox.com/public/users/37005" target="_blank">
 <img src="https://raw.githubusercontent.com/JavierOlmedo/JavierOlmedo/main/img/offshore.gif" height="100" alt="Offshore Pro Lab"></a>
 -->
 

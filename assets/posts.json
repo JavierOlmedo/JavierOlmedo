@@ -1,5 +1,20 @@
 [
   {
+    "title": "Bedside WriteUp",
+    "url": "https://hackpuntes.com/posts/hackthebox/machines/bedside-writeup/",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "PingPong WriteUp",
+    "url": "https://hackpuntes.com/posts/hackthebox/machines/pingpong-writeup/",
+    "date": "2026-11-21"
+  },
+  {
+    "title": "Nimbus WriteUp",
+    "url": "https://hackpuntes.com/posts/hackthebox/machines/nimbus-writeup/",
+    "date": "2026-11-14"
+  },
+  {
     "title": "Garfield WriteUp",
     "url": "https://hackpuntes.com/posts/hackthebox/machines/garfield-writeup/",
     "date": "2026-11-07"
@@ -13,20 +28,5 @@
     "title": "MakeSense WriteUp",
     "url": "https://hackpuntes.com/posts/hackthebox/machines/makesense-writeup/",
     "date": "2026-10-31"
-  },
-  {
-    "title": "Dark Embargo WriteUp",
-    "url": "https://hackpuntes.com/posts/hackthebox/challenges/dark-embargo/",
-    "date": "2026-10-26"
-  },
-  {
-    "title": "Checkpoint WriteUp",
-    "url": "https://hackpuntes.com/posts/hackthebox/machines/checkpoint-writeup/",
-    "date": "2026-10-24"
-  },
-  {
-    "title": "PHP2Shell, the critical PHP RCE (CVE-2026-109618 and CVE-2026-109619)",
-    "url": "https://hackpuntes.com/posts/php2shell-php-rce-cve-2026-109618-109619/",
-    "date": "2026-10-21"
   }
 ]

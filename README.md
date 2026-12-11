@@ -18,6 +18,7 @@
 <a href="https://www.exploit-db.com/?author=9580"><img src="assets/dist/nav-exploit-db.svg" height="34" alt="exploit-db"></a>
 <a href="https://medium.com/@javierolmedo"><img src="assets/dist/nav-medium.svg" height="34" alt="medium"></a>
 <a href="https://x.com/jjavierolmedo"><img src="assets/dist/nav-x.svg" height="34" alt="x"></a>
+<a href="https://buymeacoffee.com/javierolmedo"><img src="assets/dist/nav-buy-me-a-coffee.svg" height="34" alt="buy me a coffee"></a>
 </p>
 <!-- NAV:END -->
 

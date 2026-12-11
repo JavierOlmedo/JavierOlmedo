@@ -38,6 +38,7 @@ links = [
   # ["0day.today", "https://0day.today/author/33736", "0day"],
   ["medium", "https://medium.com/@javierolmedo", "medium"],
   ["x", "https://x.com/jjavierolmedo", "x"],
+  ["buy me a coffee", "https://buymeacoffee.com/javierolmedo", "buymeacoffee"],
 ]
 
 # Section titles: key = [emoji, title, right-hand note]. {cves} = number of CVEs.

@@ -122,12 +122,12 @@
 
 <!-- POSTS:START -->
 <p align="center">
-<a href="https://hackpuntes.com/posts/hackthebox/machines/bedside-writeup/"><img src="assets/dist/post-1.svg" width="100%" alt="Bedside WriteUp · 5 Dec 2026"></a>
-<a href="https://hackpuntes.com/posts/hackthebox/machines/pingpong-writeup/"><img src="assets/dist/post-2.svg" width="100%" alt="PingPong WriteUp · 21 Nov 2026"></a>
-<a href="https://hackpuntes.com/posts/hackthebox/machines/nimbus-writeup/"><img src="assets/dist/post-3.svg" width="100%" alt="Nimbus WriteUp · 14 Nov 2026"></a>
-<a href="https://hackpuntes.com/posts/hackthebox/machines/garfield-writeup/"><img src="assets/dist/post-4.svg" width="100%" alt="Garfield WriteUp · 7 Nov 2026"></a>
-<a href="https://hackpuntes.com/posts/obsidian-hackpuntes-theme/"><img src="assets/dist/post-5.svg" width="100%" alt="Hackpuntes for Obsidian: a Theme for Pentest, Red Team and CTF Notes · 4 Nov 2026"></a>
-<a href="https://hackpuntes.com/posts/hackthebox/machines/makesense-writeup/"><img src="assets/dist/post-6.svg" width="100%" alt="MakeSense WriteUp · 31 Oct 2026"></a>
+<a href="https://hackpuntes.com/posts/labs/hoad/"><img src="assets/dist/post-1.svg" width="100%" alt="HOAD: The Heist of Active Directory (Money Heist in an AD lab) · 11 Dec 2026"></a>
+<a href="https://hackpuntes.com/posts/hackthebox/machines/bedside-writeup/"><img src="assets/dist/post-2.svg" width="100%" alt="Bedside WriteUp · 5 Dec 2026"></a>
+<a href="https://hackpuntes.com/posts/hackthebox/machines/pingpong-writeup/"><img src="assets/dist/post-3.svg" width="100%" alt="PingPong WriteUp · 21 Nov 2026"></a>
+<a href="https://hackpuntes.com/posts/hackthebox/machines/nimbus-writeup/"><img src="assets/dist/post-4.svg" width="100%" alt="Nimbus WriteUp · 14 Nov 2026"></a>
+<a href="https://hackpuntes.com/posts/hackthebox/machines/garfield-writeup/"><img src="assets/dist/post-5.svg" width="100%" alt="Garfield WriteUp · 7 Nov 2026"></a>
+<a href="https://hackpuntes.com/posts/obsidian-hackpuntes-theme/"><img src="assets/dist/post-6.svg" width="100%" alt="Hackpuntes for Obsidian: a Theme for Pentest, Red Team and CTF Notes · 4 Nov 2026"></a>
 </p>
 <!-- POSTS:END -->
 

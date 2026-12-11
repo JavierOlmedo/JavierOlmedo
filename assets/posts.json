@@ -1,5 +1,10 @@
 [
   {
+    "title": "HOAD: The Heist of Active Directory (Money Heist in an AD lab)",
+    "url": "https://hackpuntes.com/posts/labs/hoad/",
+    "date": "2026-12-11"
+  },
+  {
     "title": "Bedside WriteUp",
     "url": "https://hackpuntes.com/posts/hackthebox/machines/bedside-writeup/",
     "date": "2026-12-05"
@@ -23,10 +28,5 @@
     "title": "Hackpuntes for Obsidian: a Theme for Pentest, Red Team and CTF Notes",
     "url": "https://hackpuntes.com/posts/obsidian-hackpuntes-theme/",
     "date": "2026-11-04"
-  },
-  {
-    "title": "MakeSense WriteUp",
-    "url": "https://hackpuntes.com/posts/hackthebox/machines/makesense-writeup/",
-    "date": "2026-10-31"
   }
 ]
